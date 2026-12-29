@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "xxxrng-vizuals",
+  "version": "${version}",
+  "name": "xxxrng vizuals",
+  "description": "Візуальні ефекти, компас із мітками, таймер подій і ціна за штуку.",
+  "authors": ["xxxrng"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["xxxrng.vizuals.VizualsClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
